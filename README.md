@@ -6,7 +6,7 @@ My main focus right now is the **Apple Security Bounty** program—hunting logic
 
 ### Recent Security Research
 *   **CVE-2025-46280** (Assigned Dec 2025)
-    *   *Impact:* An app may be able to execute arbitrary code with kernel privileges
+    *   *Impact:* An app may be able to cause unexpected system termination
     *   *Description:* An out-of-bounds read was addressed with improved bounds checking.
 
 *   **CVE-2026-20654**
