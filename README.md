@@ -4,8 +4,8 @@ Hey, I'm **Jian**. I like breaking iOS security mitigations and building weird t
 
 My main focus right now is **Apple Bug Bounty** program hunting logic bugs, kernel issues, and writing PoCs.
 
-### Recent Security Research
-*   **CVE-2025-46280** (Assigned Dec 2025)
+### CVEs
+*   **CVE-2025-46280**
     *   *Impact:* An app may be able to cause unexpected system termination
     *   *Description:* An out-of-bounds read was addressed with improved bounds checking.
 
@@ -16,6 +16,14 @@ My main focus right now is **Apple Bug Bounty** program hunting logic bugs, kern
 *   **CVE-2026-28867**
     *   *Impact:* An app may be able to leak sensitive kernel state
     *   *Description:* This issue was addressed with improved authentication.
+
+*   **CVE-2026-43664**
+    *   *Impact:* An app may be able to access sensitive user data
+    *   *Description:* This issue was addressed with improved data protection.
+
+*   **CVE-2026-84636**
+    *   *Impact:* An app may be able to access sensitive user data
+    *   *Description:* An authorization issue was addressed with improved state management.
 
 ### The Tech Stack
 *   **Reversing:** IDA Pro, Ghidra, Hopper Disassembler
