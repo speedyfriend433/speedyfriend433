@@ -26,14 +26,14 @@ My main focus right now is **Apple Bug Bounty** program hunting logic bugs, kern
     *   *Description:* An authorization issue was addressed with improved state management.
 
 ### The Tech Stack
-*   **Reversing:** IDA Pro, Ghidra, Hopper Disassembler
-*   **Dev:** Swift (SwiftUI)
+*   **Reversing:** IDA Pro, Ghidra, Hopper Disassembler, Veyra
+*   **Dev:** Swift, Rust
 *   **Focus:** Bugs in Apple deviecs
 
-### Projects
-*   **IPASigner** – Sign & inject tweaks into `.ipa` files on the fly.
+### Notable Projects
+*   **Veyra** – Terminal-native binary analysis and decompilation in Rust.
 *   **ReDyne** – Attempting to build a proper native decompiler for iOS.
-*   **DexLoom** – iOS app for running native APKs (Work in Progress).
+*   **Opstone** – Native Rust AArch64 disassembly with structured operands & Capstone differential verification.
 *   **UniGram** – Simple app to scrape and push university notifications.
 
 ---
